@@ -80,3 +80,15 @@ ps -eo pid,lstart,etime,cmd | grep 'wg'
 
 `apk update apk upgrade`
 
+## v2rayA
+
+v2rayA [v2rayA](https://github.com/v2rayA/v2rayA/blob/main/README_zh.md) 局域网管理地址 `10.10.10.11:2017` socks 端口 20170
+
+允许局域网连接 ＋ 开启 ip 转发
+
+设置代理探测时间 60s
+
+meetube [meetube-tv](https://github.com/yashoncode/meetube-tv) 特点是程序内设置代理，用局域网代理可以不用别的切换直接访问 youtube 。
+
+
+

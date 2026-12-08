@@ -61,7 +61,7 @@ description: Windows 安装介绍
 
 ## 办公软件
 
-1. Office 下载 [https://otp.landian.vip/zh-cn/download.html](https://otp.landian.vip/zh-cn/download.html)
+1. Office 下载 [office tool plus](https://github.com/YerongAI/Office-Tool/releases/)
 
 2. vivo办公套件 [官方下载](https://quantumkit.vivo.com/#/)
 
@@ -81,7 +81,9 @@ description: Windows 安装介绍
 
 10. pdf 编辑器 [foxit-phantompdf](https://filecr.com/windows/foxit-phantompdf/)
 
-11. 
+11. wps [wps教育版](https://nit.neea.edu.cn/html1/report/2410/22-1.htm)
+
+12. 
 
 ## 图像编辑
 
