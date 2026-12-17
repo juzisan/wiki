@@ -136,6 +136,39 @@ description: nas 设置
 
 
 
+
+
+### gopeed web 版下载
+
+1. [gopeed web](https://github.com/GopeedLab/gopeed)
+
+2. 上传到 back 的 gopeed 文件夹下面，只需要一个 gopeed 文件。
+
+3. 执行建立自启动服务 `sudo nano /etc/systemd/system/gopeed-web.service`
+
+4. 编辑内容为
+
+   ```bash
+   [Unit]
+   Description=Gopeed Web Service
+   After=network-online.target
+   Wants=network-online.target
+   
+   [Service]
+   Type=simple
+   User=gly
+   ExecStart=/home/back/gopeed/gopeed
+   Restart=on-failure
+   RestartSec=5
+   
+   [Install]
+   WantedBy=multi-user.target
+   ```
+
+5. 查看服务状态 `systemctl status gopeed-web.service`
+
+
+
 ## Fedora 服务器当 nas
 
 ### 安装 Fedora
